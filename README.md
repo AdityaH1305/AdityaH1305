@@ -29,12 +29,12 @@ Computer Science undergrad at **IIIT Pune**, splitting time between deep learnin
 ```
 ┌─ ATTRIBUTES ──────────────────────────────────────────────┐
 │                                                           │
-│   DEEP LEARNING          ████████████████░░░░   Primary    │
-│   BACKEND ENGINEERING    ███████████████░░░░░   Primary    │
-│   COMPUTER VISION        ██████████████░░░░░░   Secondary  │
-│   RECOMMENDER SYSTEMS    █████████████░░░░░░░   Secondary  │
-│   SYSTEM DESIGN          ██████████░░░░░░░░░░   Training   │
-│   MLOps / DEPLOYMENT     ████████░░░░░░░░░░░░   Training   │
+│   DEEP LEARNING          ████████████████░░░░   Primary   │
+│   BACKEND ENGINEERING    ███████████████░░░░░   Primary   │
+│   COMPUTER VISION        ██████████████░░░░░░   Secondary │
+│   RECOMMENDER SYSTEMS    █████████████░░░░░░░   Secondary │
+│   SYSTEM DESIGN          ██████████░░░░░░░░░░   Training  │
+│   MLOps / DEPLOYMENT     ████████░░░░░░░░░░░░   Training  │
 │                                                           │
 └───────────────────────────────────────────────────────────┘
 ```
@@ -117,18 +117,6 @@ MLOps, model serving at scale, and distributed systems design
 <td align="center" width="100"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="46" alt="Postman" /><br/><sub><b>Postman</b></sub></td>
 </tr>
 </table>
-
-<br/>
-
-```mermaid
-flowchart LR
-    A["📊 Data"] --> B["🧠 Model<br/>PyTorch · TF · OpenCV"]
-    B --> C["⚙️ Service<br/>FastAPI · Flask"]
-    C --> D["🖥️ Interface<br/>React · Next.js"]
-    C --> E["🗄️ Storage<br/>MySQL · SQLite"]
-    D --> F["🚀 Deploy<br/>Docker · Linux · Git"]
-    E --> F
-```
 
 ---
 
@@ -243,6 +231,7 @@ flowchart LR
 <div align="center">
 <img src="https://github-readme-streak-stats-eight.vercel.app/?user=AdityaH1305&theme=tokyonight&hide_border=true&border_radius=8" />
 </div>
+
 ---
 
 ## 🐍 &nbsp;Speedrun Route
